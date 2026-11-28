@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset or code, please cite it as below."
 type: dataset
 title: "CrossSysMfg: A Synthetic Benchmark Dataset of Cross-System Manufacturing Records with Injected Faults and Ground Truth"
-version: "1.2.0"
+version: "1.2.1"
 date-released: "2026-11-28"   # the day of the Zenodo deposit
 authors:
   - family-names: "Krishnappa Kumar"
@@ -26,4 +26,4 @@ keywords:
   - digital twin
   - discrete-event simulation
 repository-code: "https://github.com/ashwinkrkumar/crosssysmfg"
-doi: "10.5281/zenodo.24633472"
+doi: "10.5281/zenodo.24634443"

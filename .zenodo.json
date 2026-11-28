@@ -1,7 +1,7 @@
 {
   "title": "CrossSysMfg: A Synthetic Benchmark Dataset of Cross-System Manufacturing Records with Injected Faults and Ground Truth",
   "upload_type": "dataset",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "creators": [
     {
       "name": "Krishnappa Kumar, Ashwin",

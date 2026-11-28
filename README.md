@@ -2,7 +2,7 @@
 
 A synthetic benchmark dataset of cross-system manufacturing records with injected faults and ground truth.
 
-Version 1.2.0. DOI: [10.5281/zenodo.24633472](https://doi.org/10.5281/zenodo.24633472). Authors: Ashwin Krishnappa Kumar (ORCID [0009-0007-7020-4227](https://orcid.org/0009-0007-7020-4227)), Tesla, Inc., Austin, TX 78725, USA; Srihari Srithar (ORCID [0009-0007-3658-2371](https://orcid.org/0009-0007-3658-2371)), Independent Researcher, Leander, TX 78641, USA.
+Version 1.2.1. DOI: [10.5281/zenodo.24634443](https://doi.org/10.5281/zenodo.24634443). Authors: Ashwin Krishnappa Kumar (ORCID [0009-0007-7020-4227](https://orcid.org/0009-0007-7020-4227)), Tesla, Inc., Austin, TX 78725, USA; Srihari Srithar (ORCID [0009-0007-3658-2371](https://orcid.org/0009-0007-3658-2371)), Independent Researcher, Leander, TX 78641, USA.
 
 The first author is employed by Tesla, Inc. This work is independent of that employment. It was not funded or endorsed by Tesla, Inc., uses no data from Tesla, Inc. and does not represent the views or opinions of Tesla, Inc.
 
@@ -218,7 +218,11 @@ Release 1.2 was produced with Python 3.9.25, NumPy 2.0.2 and pandas 2.3.3. A sec
 
 ## Version history
 
-Versions 1.0 and 1.1 were development versions and were not released. Version 1.2 is the first public release.
+Versions 1.0 and 1.1 were development versions and were not released. Version 1.2.0 was the first public release.
+
+### Changes in version 1.2.1 (from 1.2.0)
+
+- Documentation only. The README and the citation metadata were revised. The data, the code, the validation outputs, the figures and the checksums are identical to version 1.2.0.
 
 ### Changes in version 1.2 (from 1.1)
 
@@ -236,10 +240,6 @@ Versions 1.0 and 1.1 were development versions and were not released. Version 1.
 - The generator compares times at the three-decimal precision of the files, so that its linkage decisions match a rule run on the files at the edge of the time window.
 - New column `background_jitter_sd` in `scenarios.csv`. Clearer rules on permitted inputs and the warm-up flag.
 
-## Related code
-
-The generator extends the simulation script of an earlier study by the first author on data-layer functions for a plant-level digital twin. That study was not published. Its script and result tables are at https://github.com/ashwinkrkumar/data-centric-digital-twin. The records, labels and ground-truth files of CrossSysMfg were not part of it.
-
 ## How the code was written
 
 The generator, export and validation code were written with the help of an AI coding assistant (Claude, Anthropic) under the first author's direction. The version 1.1 revisions were made with the same assistant under the second author's direction, and the version 1.2 revisions under the first author's direction. The authors ran the code and reviewed its output.
@@ -250,6 +250,6 @@ Data, validation outputs and documentation: CC BY 4.0 (see `LICENSE-DATA.txt`). 
 
 ## How to cite
 
-Krishnappa Kumar, A.; Srithar, S. CrossSysMfg: A Synthetic Benchmark Dataset of Cross-System Manufacturing Records with Injected Faults and Ground Truth (version 1.2.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.24633472
+Krishnappa Kumar, A.; Srithar, S. CrossSysMfg: A Synthetic Benchmark Dataset of Cross-System Manufacturing Records with Injected Faults and Ground Truth (version 1.2.1). Zenodo, 2026. https://doi.org/10.5281/zenodo.24634443
 
 Development repository: https://github.com/ashwinkrkumar/crosssysmfg
