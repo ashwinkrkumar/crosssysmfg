@@ -1,0 +1,8 @@
+# Release 1.2 was produced with Python 3.9.25, NumPy 2.0.2 and pandas 2.3.3.
+# Python 3.13.18 with NumPy 2.5.3 and pandas 3.0.5 gave identical dataset content and validation outputs.
+numpy>=2.0
+pandas>=2.2
+# Only for make_figures.py
+matplotlib>=3.8
+# Only for the extra experiment modes of dt_experiment.py (test, main, heldout). Not needed for the dataset.
+# scikit-learn>=1.3

@@ -1,0 +1,32 @@
+{
+  "title": "CrossSysMfg: A Synthetic Benchmark Dataset of Cross-System Manufacturing Records with Injected Faults and Ground Truth",
+  "upload_type": "dataset",
+  "version": "1.2.0",
+  "creators": [
+    {
+      "name": "Krishnappa Kumar, Ashwin",
+      "affiliation": "Tesla, Inc., Austin, TX 78725, USA",
+      "orcid": "0009-0007-7020-4227"
+    },
+    {
+      "name": "Srithar, Srihari",
+      "affiliation": "Independent Researcher, Leander, TX 78641, USA",
+      "orcid": "0009-0007-3658-2371"
+    }
+  ],
+  "description": "<p>CrossSysMfg is a synthetic benchmark of manufacturing records from four source systems (ERP, MES, QMS and machine controller) that report on the same simulated two-stage plant. Twenty-seven scenarios inject identifier faults, clock and latency faults, and value faults at controlled rates. The release holds 10.8 million delivered records for 67,500 jobs across 45 seeds, a label for every generated record, the full ground truth, fixed training, development and test splits, the generator and the validation code.</p><p>The data are fully synthetic. No plant data were used. The first author is employed by Tesla, Inc. This work is independent of that employment. It was not funded or endorsed by Tesla, Inc. and does not represent its views or opinions.</p><p>Licence: CC BY 4.0 for the data and documentation, MIT for the code.</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "synthetic data",
+    "benchmark dataset",
+    "manufacturing",
+    "record linkage",
+    "data quality",
+    "data integration",
+    "digital twin",
+    "discrete-event simulation",
+    "ERP",
+    "MES"
+  ]
+}

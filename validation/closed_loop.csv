@@ -1,0 +1,5 @@
+scenario,clean_reference,naive_merge,data_layer,naive_vs_ref,naive_vs_ref_ci95,layer_vs_ref,layer_vs_ref_ci95,naive_vs_layer,naive_vs_layer_ci95
+joint10,3.9322,5.083,4.2382,1.1508,0.2722,0.306,0.0612,0.8449,0.2563
+joint20,3.9322,6.1526,4.7012,2.2204,0.274,0.769,0.0966,1.4514,0.2593
+joint30,3.9322,6.8025,5.1436,2.8704,0.4051,1.2114,0.1333,1.6589,0.34
+joint40,3.9322,7.2212,5.5744,3.289,0.4507,1.6422,0.1833,1.6468,0.3745

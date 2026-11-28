@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+type: dataset
+title: "CrossSysMfg: A Synthetic Benchmark Dataset of Cross-System Manufacturing Records with Injected Faults and Ground Truth"
+version: "1.2.0"
+date-released: "2026-11-28"   # the day of the Zenodo deposit
+authors:
+  - family-names: "Krishnappa Kumar"
+    given-names: "Ashwin"
+    orcid: "https://orcid.org/0009-0007-7020-4227"
+    affiliation: "Tesla, Inc., Austin, TX 78725, USA"
+  - family-names: "Srithar"
+    given-names: "Srihari"
+    orcid: "https://orcid.org/0009-0007-3658-2371"
+    affiliation: "Independent Researcher, Leander, TX 78641, USA"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - synthetic data
+  - benchmark dataset
+  - manufacturing
+  - record linkage
+  - data quality
+  - data integration
+  - digital twin
+  - discrete-event simulation
+repository-code: "https://github.com/ashwinkrkumar/crosssysmfg"
+doi: "10.5281/zenodo.24633472"

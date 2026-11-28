@@ -1,0 +1,3 @@
+scenarios 27  seeds 45  jobs 67500  delivered records 10799969  label rows 10935000
+truth checks {'rows': True, 'order': True, 'tardiness': True}
+all integrity checks passed for 27 scenario files
